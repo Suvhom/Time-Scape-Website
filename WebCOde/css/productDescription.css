@@ -1,0 +1,447 @@
+/* Define custom font faces */
+@font-face {
+    font-family: "Poppins";
+    src: url("../fonts/Poppins-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Poppins";
+    src: url("../fonts/Poppins-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Poppins";
+    src: url("../fonts/Poppins-Italic.ttf") format("truetype");
+    font-weight: 400;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: "Poppins";
+    src: url("../fonts/Poppins-Light.ttf") format("truetype");
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Poppins";
+    src: url("../fonts/Poppins-Medium.ttf") format("truetype");
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Poppins";
+    src: url("../fonts/Poppins-SemiBold.ttf") format("truetype");
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Poppins";
+    src: url("../fonts/Poppins-Black.ttf") format("truetype");
+    font-weight: 900;
+    font-style: normal;
+}
+
+/* Reset margin, padding, and box-sizing for all elements */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Global body styling */
+body {
+    background-color: black;
+}
+
+/* Main wrapper styling */
+.main-wrap {
+   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+/* Product container styling */
+.main-wrap .product {
+    width: 90%;
+    max-width: 750px;
+    display: flex;
+}
+
+/* Image gallery styling */
+.main-wrap .product .image-gallery {
+    flex-basis: 43%;
+    background: white;
+    box-shadow: -10px 5px 10px 10px rgba(0, 0, 0, 0.1);
+    transform: scale(1.07);
+    position: relative;
+}
+
+/* Image styling within the gallery */
+.main-wrap .product .image-gallery img {
+    width: 100%;
+    padding-top: 100px;
+}
+
+/* Product details container styling */
+.main-wrap .product .product-details {
+    flex-basis: 55%;
+    background: grey;
+    box-shadow: -10px 5px 10px 1px rgba(0, 0, 0, 0.1);
+    padding: 40px 30px 40px 40px;
+}
+
+/* Styling for product details section */
+.main-wrap .product .product-details .details {
+    margin-bottom: 20px;
+}
+
+/* Styling for product title */
+.main-wrap .product .product-details .details h2 {
+    font-family: "Poppins";
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 35px;
+    margin-bottom: 15px;
+    color: #011627;
+}
+
+/* Styling for product subtitle */
+.main-wrap .product .product-details .details h3 {
+    font-family: "Poppins";
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 35px;
+    margin-bottom: 15px;
+    color: #011627;
+}
+
+/* Styling for product price */
+.main-wrap .product .product-details .details h4 {
+    font-family: "Poppins";
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 25px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    color: red;
+    margin-bottom: 10px;
+}
+
+/* Styling for product description */
+.main-wrap .product .product-details .details p {
+    font-family: "Poppins";
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 25px;
+    color: #011627;
+}
+
+/* Styling for size selection section */
+.main-wrap .product .product-details .sizes {
+    margin-bottom: 20px;
+}
+
+/* Styling for size selection form */
+.main-wrap .product .product-details .sizes .form .select-size {
+    display: flex;
+    align-items: center;
+}
+
+/* Styling for size selection label */
+.main-wrap .product .product-details .sizes .form .select-size h3 {
+    font-family: "Poppins";
+    width: 70px;
+    margin-right: 30px;
+    font-size: 20px;
+    font-weight: 500;
+    color: #011627;
+}
+
+/* Styling for size selection options */
+.main-wrap .product .product-details .sizes .form .select-size label {
+    display: flex;
+    align-items: center;
+}
+
+/* Hide default radio button */
+.main-wrap .product .product-details .sizes .form .select-size label input {
+    display: none;
+}
+
+/* Styling for size option text */
+.main-wrap .product .product-details .sizes .form .select-size label span {
+    font-family: "Poppins";
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 25px;
+    color: #011627;
+    display: inline-block;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+/* Styling for selected size option */
+.main-wrap .product .product-details .sizes .form .select-size label input:checked+span {
+    font-weight: 600;
+    font-family: "Poppins";
+    color: #00b4d8;
+}
+
+/* Styling for color selection section */
+.main-wrap .product .product-details .colors {
+    margin-bottom: 20px;
+}
+
+/* Styling for color selection form */
+.main-wrap .product .product-details .colors .form .select-color {
+    display: flex;
+    align-items: center;
+}
+
+/* Styling for color selection label */
+.main-wrap .product .product-details .colors .form .select-color h3 {
+    font-family: "Poppins";
+    width: 70px;
+    margin-right: 30px;
+    font-size: 20px;
+    font-weight: 500;
+    color: #011627;
+}
+
+/* Styling for color selection options */
+.main-wrap .product .product-details .colors .form .select-color label {
+    display: flex;
+    align-items: center;
+}
+
+/* Hide default radio button */
+.main-wrap .product .product-details .colors .form .select-color input {
+    display: none;
+}
+
+/* Styling for color option circles */
+.main-wrap .product .product-details .colors .form .select-color span {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+/* Styling for specific color options */
+.main-wrap .product .product-details .colors .form .select-color .color-1 {
+    background: black;
+}
+
+.main-wrap .product .product-details .colors .form .select-color .color-2 {
+    background: white;
+}
+
+.main-wrap .product .product-details .colors .form .select-color .color-3 {
+    background: darkgray;
+}
+
+/* Styling for selected color option */
+.main-wrap .product .product-details .colors .form .select-color label input:checked+span {
+    transform: scale(.7);
+    box-shadow: 0 0 0 4px #fff, 0 0 0 6px #011627;
+}
+
+/* Styling for quantity selection section */
+.main-wrap .product .product-details .quantity {
+    margin-bottom: 50px;
+}
+
+/* Styling for quantity selection form */
+.main-wrap .product .product-details .quantity .select-quantity {
+    display: flex;
+    align-items: center;
+}
+
+/* Styling for quantity selection label */
+.main-wrap .product .product-details .quantity .select-quantity h3 {
+    font-family: "Poppins";
+    width: 70px;
+    margin-right: 30px;
+    font-size: 20px;
+    font-weight: 500;
+    color: #011627;
+}
+
+/* Styling for quantity input field */
+.main-wrap .product .product-details .quantity .select-quantity input {
+    background: #e8e8e8;
+    border: 0;
+    outline: 0;
+    padding: 2px 2px 2px 15px;
+    border-radius: 12px;
+    width: 50px;
+}
+
+/* Styling for submit button container */
+.main-wrap .product .product-details .sub-btn {
+    padding: 0 30px;
+}
+
+/* Styling for submit button */
+.main-wrap .product .product-details .sub-btn .submit {
+    font-family: "Poppins";
+    width: 100%;
+    padding: 10px;
+    border: 0;
+    outline: 0;
+    background: #0077b6;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 500;
+    border-radius: 30px;
+    box-shadow: 0 10px 10px rgba(85, 63, 240, 0.25);
+    cursor: pointer;
+    transition: .4s linear;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Hover effect for submit button */
+.main-wrap .product .product-details .sub-btn .submit:hover {
+    background: #00b4d8;
+}
+
+/* Animation for submit button hover effect */
+.main-wrap .product .product-details .sub-btn .submit:hover::before {
+    animation: light .4s linear forwards;
+}
+
+/* Keyframes for light animation */
+@keyframes light {
+    0% {
+        left: -100%;
+    }
+    100% {
+        left: 100%;
+    }
+}
+
+/* Active state for submit button */
+.submit:active {
+    transform: scale(0.98);
+}
+
+/* Tooltip styling */
+[data-tooltip] {
+    position: relative;
+    cursor: pointer;
+}
+
+/* Tooltip text styling */
+[data-tooltip]::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    top: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #333;
+    color: #fff;
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 5px;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    z-index: 10;
+}
+
+/* Tooltip hover effect */
+[data-tooltip]:hover::after {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) translateY(-5px);
+}
+
+/* Remove default list styling */
+ul {
+    list-style: none;
+}
+
+/* Remove default link styling */
+a {
+    text-decoration: none;
+}
+
+/* Styling for buttons */
+button {
+    cursor: pointer;
+    border: none;
+    background: none;
+}
+
+/* Navbar styling */
+header {
+    background: black;
+    border-radius: 30px;
+}
+
+header .navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 30px;
+    height: 100px;
+}
+
+/* Styling for navbar logo text */
+.navbar .nav-logo .logo-text {
+    font-family: "Poppins";
+    color: white;
+    font-size: xx-large;
+    margin-left: 400px;
+}
+
+/* Styling for navbar logo image */
+.navbar .logo-image {
+    width: 70px;
+}
+
+/* Styling for navbar menu */
+.navbar .nav-menu {
+    display: flex;
+    gap: 30px;
+}
+
+/* Styling for navbar links */
+.navbar .nav-menu .nav-link {
+    font-family: "Poppins";
+    color: white;
+    padding: 10px 18px;
+    background: grey;
+    border-radius: 30px;
+    transition: 0.5s ease;
+}
+
+/* Hover effect for navbar links */
+.navbar .nav-menu .nav-link:hover {
+    color: black;
+    background: white;
+}
+
+
+
+
+/* Styling for home product section */
+.homeProduct {
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+}

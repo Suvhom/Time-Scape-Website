@@ -1,0 +1,274 @@
+@font-face {
+	font-family: "Poppins";
+	src: url("../fonts/Poppins-Regular.ttf") format("truetype");
+	font-weight: 400;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: "Poppins";
+	src: url("../fonts/Poppins-Bold.ttf") format("truetype");
+	font-weight: 700;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: "Poppins";
+	src: url("../fonts/Poppins-Italic.ttf") format("truetype");
+	font-weight: 400;
+	font-style: italic;
+}
+
+@font-face {
+	font-family: "Poppins";
+	src: url("../fonts/Poppins-Light.ttf") format("truetype");
+	font-weight: 300;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: "Poppins";
+	src: url("../fonts/Poppins-Medium.ttf") format("truetype");
+	font-weight: 500;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: "Poppins";
+	src: url("../fonts/Poppins-SemiBold.ttf") format("truetype");
+	font-weight: 600;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: "Poppins";
+	src: url("../fonts/Poppins-Black.ttf") format("truetype");
+	font-weight: 900;
+	font-style: normal;
+}
+
+
+
+
+
+body {
+	font-family: "Poppins", sans-serif;
+	margin: 0;
+	padding: 0;
+	background-color: black;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+	background-size: cover;
+}
+
+
+
+
+
+
+
+
+
+ul {
+	list-style: none;
+
+}
+
+a {
+	text-decoration: none;
+}
+
+button {
+	cursor: pointer;
+	border: none;
+	background: none;
+}
+
+
+
+
+
+
+/* Navbar styling */
+header {
+	background: black;
+
+	border-radius: 30px;
+
+}
+
+header .navbar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin: 30px;
+	height: 100px;
+
+}
+
+.navbar .nav-logo .logo-text {
+	font-family: "Poppins";
+	color: white;
+	font-size: xx-large;
+	margin-left: 400px;
+
+
+}
+
+.navbar .logo-image {
+	width: 70px;
+
+}
+
+.navbar .nav-menu {
+	display: flex;
+	gap: 30px;
+
+}
+
+.navbar .nav-menu .nav-link {
+	color: white;
+	padding: 10px 18px;
+	background: grey;
+	border-radius: 30px;
+	transition: 0.5s ease;
+}
+
+.navbar .nav-menu .nav-link:hover {
+	color: black;
+	background: white;
+}
+
+.hero-section {
+	min-height: 50vh;
+
+
+}
+
+.hero-section .section-content {
+	display: flex;
+	align-items: center;
+	min-height: 50vh;
+	color: white;
+	justify-content: space-between;
+	text-align: center;
+	margin-right: 200px;
+	margin-left: 200px;
+	margin-top: 10px;
+
+
+
+
+
+
+}
+
+.hero-section .hero-details .title {
+	font-size: xx-large;
+
+
+
+
+}
+
+
+
+.hero-section .hero-details .subtitle {
+	margin-top: 8px;
+	/*					max-width: 70%;*/
+	font-size: x-large;
+
+
+}
+
+.hero-section .hero-details .description {
+	/*					max-width: 70%;*/
+	/*					margin: 24px 0 40px;*/
+	text-align: justify;
+
+}
+
+.hero-section .hero-details .buttons {
+	display: flex;
+	gap: 5px;
+
+
+}
+
+.hero-section .hero-details .button {
+	padding: 10px 20px;
+	border: 2px;
+	color: white;
+	border-radius: 30px;
+	background: grey;
+	transition: 0.5s ease;
+}
+
+.hero-section .hero-details .button:hover {
+	color: black;
+
+	background: white;
+}
+
+.hero-section .hero-image-wrapper {
+	max-width: 500px;
+	margin-right: 30px;
+}
+
+
+
+.hero-section .base-design {
+	color: white;
+	display: flex;
+	align-items: center;
+	margin: 10px;
+	gap: 50px;
+	background: gray;
+    padding: 10px;
+	height: 250px;
+	/*					transition: 0.5s ease;*/
+	
+	display: flex;
+	justify-content: center ;
+    border-radius: 10px;
+}
+
+.hero-section .base-design .end-description {
+	transition: 0.5s ease;
+}
+
+.hero-section .base-design .end-description:hover {
+	color: black;
+	background: transparent;
+}
+
+
+.hero-section .base-design .company-details:hover {
+	color: black;
+	background: transparent;
+}
+
+.hero-section .base-design .category-details:hover {
+	color: black;
+	background: transparent;
+}
+
+.hero-section .base-design .information-details:hover {
+	color: black;
+	background: transparent;
+}
+
+.hero-section .base-design .legal-details:hover {
+	color: black;
+	background: transparent;
+}
+
+.homeProduct {
+	align-items: center;
+	justify-content: center;
+	margin: auto;
+}
